@@ -1,0 +1,24 @@
+# Model files (too large for GitHub)
+*.pt
+*.tar.gz
+model*
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Large binaries
+*.exe
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+temp_*/
+*_temp
