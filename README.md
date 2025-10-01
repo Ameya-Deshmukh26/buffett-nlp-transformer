@@ -4,7 +4,7 @@ A character-level transformer language model trained on Warren Buffett's letters
 
 ## Project Overview
 
-• **Built a character-level transformer language model using PyTorch, implemented 4-layer encoder with causal masking for autoregressive text generation.**
+• **Built a character-level transformer language model using PyTorch, implemented a 4-layer decoder-style causal language model (implemented with TransformerEncoder + causal mask) for autoregressive text generation.**
 
 • **Implemented multi-head attention mechanism (8 heads) with positional embeddings and achieved 0.21 validation loss on Warren Buffett's letters dataset.**
 
@@ -14,7 +14,7 @@ A character-level transformer language model trained on Warren Buffett's letters
 
 ## Model Architecture
 
-- **Architecture**: 256-dimensional, 4-layer transformer encoder with causal masking
+- **Architecture**: 256-dimensional, 4-layer decoder-only causal transformer (implemented via TransformerEncoder with causal mask)
 - **Attention Heads**: 8 multi-head attention layers
 - **Vocabulary**: 91 characters (character-level tokenization)
 - **Context Length**: 512 characters
@@ -67,3 +67,4 @@ docker push <ECR_URI>
 - **AWS ECR** - Container registry
 - **AWS S3** - Data storage
 - **AWS Glue** - Data preprocessing
+
